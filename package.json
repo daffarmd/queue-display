@@ -1,5 +1,6 @@
 {
-  "name": "queue-app",
+  "name": "queue-display",
+  "description": "Digital queue display for loket/counter systems (SvelteKit + Tailwind v4)",
   "version": "1.0.0",
   "private": true,
   "type": "module",
